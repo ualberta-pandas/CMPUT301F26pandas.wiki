@@ -1,0 +1,1 @@
+The number of story points for a story in the backlog
