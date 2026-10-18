@@ -1,47 +1,3 @@
-## Class Responsibility Cards
-
-Cards made on 17/10/2026 by Carter Keele and David Ola
-
-# Data/Model Class
-**CampsiteUser**
-Search and filter campsites
-Join and leave lottery waitlist before draw
-Scan QR codes
-If lottery winner, reserve or decline dates
-Cancel reservation
-View list of active and past reservations
-
-**CampsiteOwner**
-Register, update, and view owned campsites
-Create and update lotteries
-View waitlists, reservations and booked dates
-Set campsite availability dates
-Set lottery window
-Set capacity for lottery waitlist
-Send messages and notifications to campsite entrants
-
-**Admin**
-Browse campsites, profiles, and images
-Remove policy-violating profiles and images
-Review notification and message logs
-CampsiteDatabase
-Save and load campsites
-Listen for real-time updates
-
-**Location**
-Provide geolocation for campsites
-Campsite
-Provides details about campsite
-
-# View Classes
-**CampsiteWebsite**
-Users see the campsite, the number of days left in the lottery, and an option to join the campsite 
-Can filter the Campsites by some criteria
-
-QRCode/QRCodeGenerator (something with image here)
-Contains image of campsite
-Redirects to the campsite url on the Campsite website
-
 # Controller Classes
 
 **CampsiteRegisterer**
@@ -65,12 +21,3 @@ Receives a rejection notification, and calls the PoolingSystem to select a new C
 **PoolingSystem**
 Selects five people using FIFO. Communicates with the notifier to notify the
 Has a method to randomly select one person from the waiting list
-
-# Use Cases
-CampsiteUser -> QRCodeGeneator -> CampsiteWebsite -> ReserverTracker -> Notifier -> Then can accept it on the CampsiteWebsite
-
-CampsiteOwner -> CampsiteWebsite -> CampsiteRegistrer -> Database -> CampsiteOwnerTracker
-
-CampsiteOwnerTracker -> Pooling System -> Notifier -> CampsiteWebsite -> ReserveTracker 
-
-
