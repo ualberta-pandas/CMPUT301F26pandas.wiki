@@ -54,7 +54,7 @@ October 18th, 2026 - Group made comments about the final draft, draft was revise
 * Users see the campsite, the number of days left in the lottery, and an option to join the campsite
 * Can filter the Campsites by some criteria
 
-**QRCode/QRCodeGenerator** (something with image here)
+**QRCode/QRCodeGenerator** 
 
 * Contains image of campsite
 * Redirects to the campsite url on the Campsite website
