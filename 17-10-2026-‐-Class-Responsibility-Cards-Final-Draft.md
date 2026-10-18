@@ -3,11 +3,10 @@
 Cards made on 17/10/2026 by Carter Keele and David Ola
 
 # Data/Model Class
-
-CampsiteUser
-- Search and filter campsites
-- Join and leave lottery waitlist before draw
-- Scan QR codes
+**CampsiteUser**
+Search and filter campsites
+Join and leave lottery waitlist before draw
+Scan QR codes
 If lottery winner, reserve or decline dates
 Cancel reservation
 View list of active and past reservations
@@ -22,17 +21,17 @@ Set capacity for lottery waitlist
 Send messages and notifications to campsite entrants
 
 **Admin**
-- Browse campsites, profiles, and images
-- Remove policy-violating profiles and images
-- Review notification and message logs
-- CampsiteDatabase
-- Save and load campsites
-- Listen for real-time updates
+Browse campsites, profiles, and images
+Remove policy-violating profiles and images
+Review notification and message logs
+CampsiteDatabase
+Save and load campsites
+Listen for real-time updates
 
 **Location**
-- Provide geolocation for campsites
+Provide geolocation for campsites
 Campsite
-- Provides details about campsite
+Provides details about campsite
 
 # View Classes
 **CampsiteWebsite**
