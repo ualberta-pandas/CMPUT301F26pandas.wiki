@@ -1,5 +1,9 @@
 # Class Responsibility Cards
 
+October 17th, 2026 - Final Draft was made by Carter Keele and David Ola
+October 18th, 2026 - Group made comments about the final draft, draft was revised and turned into Class-Responsibility Cards
+
+
 ## Data/Model Class
 
 **CampsiteUser**
