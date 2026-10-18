@@ -35,7 +35,7 @@ Campsite
 - Provides details about campsite
 
 # View Classes
-**CampsiteWebsite **
+**CampsiteWebsite**
 Users see the campsite, the number of days left in the lottery, and an option to join the campsite 
 Can filter the Campsites by some criteria
 
