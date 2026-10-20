@@ -29,4 +29,4 @@
 - US 02.07.02 As a campsite owner, I want to view a list of past reservations.
 - US 02.07.03 As a campsite owner, I want to view a list of cancelled reservations.
 - US 02.09.01 As a campsite owner, I want to view a list of entrants who have joined the waitlist for my campsite lottery.
-
+- US 03.12.01 As an admin, I want to review logs of all messages from campsite owners to entrants who reserved their campsite.
