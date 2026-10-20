@@ -1,1 +1,2 @@
-The number of story points for a story in the backlog
+The number of story points for a story in the backlog is based on the number of hours it would take to implement a certain user story.
+The decided range was 1-7, as no one thought any one feature would take more than 7 hours to implement.
