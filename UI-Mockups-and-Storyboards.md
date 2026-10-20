@@ -2,4 +2,4 @@
 <img width="772" height="1420" alt="admin_storyboard" src="https://github.com/user-attachments/assets/67775c2c-9b4a-4e28-a72b-7f7124ac3784" />
 
 Entrant UI
-<img width="3707" height="1420" alt="Entrant_UI_Mockups" src="images/Entrant_UI_Mockups.png" />
+<img width="3707" alt="Entrant_UI_Mockups" src="images/Entrant_UI_Mockups.png" />
