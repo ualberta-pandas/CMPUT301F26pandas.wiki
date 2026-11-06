@@ -54,6 +54,10 @@ In your commit message:
 
 Try not to include several unrelated changes in one commit
 
+# CI Pipeline
+- Your branch must compile
+- Your pull request must have at least 1 reviewer approval
+- Your branch must be up to date (i.e., rebase)
 
 # Other Resources
 - [Android Navigation with Compose](https://developer.android.com/develop/ui/compose/navigation)
