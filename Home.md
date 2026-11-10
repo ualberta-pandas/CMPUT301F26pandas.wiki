@@ -35,4 +35,5 @@ Allow entrants to upload profile images.
 Be able to attach a geolocation to the campsite listing. This is the location provided by the campsite owner.
 Entrants can view the campsite location by its geolocation on a map.
 
-
+# Sprint Notes
+https://docs.google.com/document/d/1FTLOJWeB-5kgR5q2KtSWQ4gyrELlqEFE1zB8VCdh_hE/edit?usp=sharing
